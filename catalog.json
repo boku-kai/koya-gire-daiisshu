@@ -1,0 +1,25 @@
+{
+ "id": "w085",
+ "title": "高野切 第一種",
+ "yomi": "こうやぎれだいいっしゅ",
+ "aliases": [],
+ "writer": "伝紀貫之",
+ "writerYomi": "でん きのつらゆき",
+ "script": "仮名",
+ "era": "平安",
+ "country": "日本",
+ "witnesses": [
+  {
+   "name": "高野切 第一種 (釈文つき、1943 年刊)",
+   "kind": "",
+   "holder": "",
+   "source": "ndl",
+   "url": "https://commons.wikimedia.org/wiki/File:NDL1139769_高野切_-_伝紀貫之書_釈文共_第1種.pdf",
+   "images": "28 ページ",
+   "rights": "",
+   "credit": "",
+   "note": "",
+   "checked": true
+  }
+ ]
+}
